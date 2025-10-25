@@ -1,0 +1,15 @@
+Archivos del sistema
+
+.DS_Store
+Thumbs.db
+
+IDEs y configuraciones
+
+.vscode/
+.idea/
+
+Archivos temporales y logs
+
+*.log
+*.tmp
+*.bak
